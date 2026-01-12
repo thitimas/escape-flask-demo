@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block content %}
+  <h2>Choose a level</h2>
+  <ul>
+    {% for num, p in puzzles.items() %}
+      <li><a href="{{ url_for('level', level_id=num) }}">Level {{ num }}: {{ p.title }}</a></li>
+    {% endfor %}
+  </ul>
+{% endblock %}

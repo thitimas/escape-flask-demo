@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Level {{ puzzle.id }}: {{ puzzle.title }}</h2>
+  <p>{{ puzzle.prompt }}</p>
+
+  <form method="POST">
+    <input name="answer" placeholder="Your answer" autocomplete="off" required />
+    <button class="btn" type="submit">Submit</button>
+  </form>
+
+  <p class="small">Attempts: {{ attempts }}</p>
+
+  {% if error %}
+    <p class="error">{{ error }}</p>
+  {% endif %}
+  {% if hint %}
+    <p class="hint">Hint: {{ hint }}</p>
+  {% endif %}
+{% endblock %}

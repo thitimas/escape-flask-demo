@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>You escaped! 🎉</h2>
+  <p>Total attempts: {{ attempts }}</p>
+  <a class="btn" href="{{ url_for('start') }}">Play Again</a>
+{% endblock %}
