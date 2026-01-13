@@ -47,7 +47,7 @@ PUZZLES = [
         "title": "Hashing vs Encryption",
         "prompt": (
             "Which one is one-way and cannot be reversed?\n"
-            "Type: HASHING or ENCRYPTION."
+            "Type: HASHING OR ENCRYPTION."
         ),
         "answer": "HASHING",
         "hint": "Passwords are usually stored this way."
