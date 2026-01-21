@@ -22,13 +22,16 @@ def start():
 
 @app.route("/level/<int:level_id>", methods=["GET", "POST"])
 def level(level_id):
+    print(level_id)
     puzzle = get_puzzle(level_id)
     if not puzzle:
         return redirect(url_for("win"))
 
     # block skipping ahead
-    if session.get("level", 1) != level_id:
-        return redirect(url_for("level", level_id=session.get("level", 1)))
+    # print( session.get("level", 1), level_id)
+    # if session.get("level", 1) != level_id:
+    #   return redirect(url_for("level", level_id=session.get("level", 1)))
+
 
     error = None
     hint = None
